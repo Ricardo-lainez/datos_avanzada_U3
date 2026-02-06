@@ -1,0 +1,50 @@
+{
+  "clientes": [
+    { "id": "CLI001", "cedula": "1722345678", "nombres": "Juan Pérez", "email": "juan.perez@mail.com", "telefono": "0998765432", "edad": 28, "genero": "M" },
+    { "id": "CLI002", "cedula": "1723456789", "nombres": "María García", "email": "maria.garcia@mail.com", "telefono": "0987654321", "edad": 32, "genero": "F" },
+    { "id": "CLI003", "cedula": "1724567890", "nombres": "Carlos López", "email": "carlos.lopez@mail.com", "telefono": "0976543210", "edad": 25, "genero": "M" },
+    { "id": "CLI004", "cedula": "1725678901", "nombres": "Ana Martínez", "email": "ana.martinez@mail.com", "telefono": "0965432109", "edad": 30, "genero": "F" },
+    { "id": "CLI005", "cedula": "1726789012", "nombres": "Pedro Rodríguez", "email": "pedro.rodriguez@mail.com", "telefono": "0954321098", "edad": 35, "genero": "M" },
+    { "id": "CLI006", "cedula": "1727890123", "nombres": "Laura Fernández", "email": "laura.fernandez@mail.com", "telefono": "0943210987", "edad": 27, "genero": "F" },
+    { "id": "CLI007", "cedula": "1728901234", "nombres": "Diego Sánchez", "email": "diego.sanchez@mail.com", "telefono": "0932109876", "edad": 29, "genero": "M" },
+    { "id": "CLI008", "cedula": "1729012345", "nombres": "Sofía Torres", "email": "sofia.torres@mail.com", "telefono": "0921098765", "edad": 26, "genero": "F" },
+    { "id": "CLI009", "cedula": "1720123456", "nombres": "Miguel Ramírez", "email": "miguel.ramirez@mail.com", "telefono": "0910987654", "edad": 31, "genero": "M" },
+    { "id": "CLI010", "cedula": "1721234567", "nombres": "Valentina Castro", "email": "valentina.castro@mail.com", "telefono": "0909876543", "edad": 24, "genero": "F" }
+  ],
+  "productos": [
+    { "id": "PROD001", "codigo": "LAP001", "nombre": "Laptop Dell XPS 15", "categoria": "Laptops", "precio": 1200.00, "stock": 15 },
+    { "id": "PROD002", "codigo": "LAP002", "nombre": "Laptop HP Pavilion", "categoria": "Laptops", "precio": 850.00, "stock": 20 },
+    { "id": "PROD003", "codigo": "MON001", "nombre": "Monitor LG 27 pulgadas", "categoria": "Monitores", "precio": 320.00, "stock": 25 },
+    { "id": "PROD004", "codigo": "TEC001", "nombre": "Teclado Mecánico Logitech", "categoria": "Periféricos", "precio": 95.00, "stock": 40 },
+    { "id": "PROD005", "codigo": "MOU001", "nombre": "Mouse Gamer Razer", "categoria": "Periféricos", "precio": 65.00, "stock": 50 },
+    { "id": "PROD006", "codigo": "CEL001", "nombre": "Smartphone Samsung Galaxy S23", "categoria": "Celulares", "precio": 950.00, "stock": 30 },
+    { "id": "PROD007", "codigo": "TAB001", "nombre": "Tablet iPad Air", "categoria": "Tablets", "precio": 650.00, "stock": 18 },
+    { "id": "PROD008", "codigo": "AUD001", "nombre": "Audífonos Sony WH-1000XM5", "categoria": "Audio", "precio": 380.00, "stock": 35 },
+    { "id": "PROD009", "codigo": "IMP001", "nombre": "Impresora HP LaserJet", "categoria": "Impresoras", "precio": 280.00, "stock": 12 },
+    { "id": "PROD010", "codigo": "CAM001", "nombre": "Webcam Logitech 4K", "categoria": "Cámaras", "precio": 150.00, "stock": 22 }
+  ],
+  "pedidos": [
+    { "id": "PED001", "clienteId": "CLI001", "fecha": "2026-01-15", "subtotal": 1200.00, "iva": 144.00, "total": 1344.00, "estado": "Completado" },
+    { "id": "PED002", "clienteId": "CLI002", "fecha": "2026-01-16", "subtotal": 850.00, "iva": 102.00, "total": 952.00, "estado": "Completado" },
+    { "id": "PED003", "clienteId": "CLI003", "fecha": "2026-01-17", "subtotal": 320.00, "iva": 38.40, "total": 358.40, "estado": "Pendiente" },
+    { "id": "PED004", "clienteId": "CLI004", "fecha": "2026-01-18", "subtotal": 160.00, "iva": 19.20, "total": 179.20, "estado": "Completado" },
+    { "id": "PED005", "clienteId": "CLI005", "fecha": "2026-01-19", "subtotal": 950.00, "iva": 114.00, "total": 1064.00, "estado": "Completado" },
+    { "id": "PED006", "clienteId": "CLI006", "fecha": "2026-01-20", "subtotal": 650.00, "iva": 78.00, "total": 728.00, "estado": "Pendiente" },
+    { "id": "PED007", "clienteId": "CLI007", "fecha": "2026-01-21", "subtotal": 380.00, "iva": 45.60, "total": 425.60, "estado": "Completado" },
+    { "id": "PED008", "clienteId": "CLI008", "fecha": "2026-01-22", "subtotal": 280.00, "iva": 33.60, "total": 313.60, "estado": "Cancelado" },
+    { "id": "PED009", "clienteId": "CLI009", "fecha": "2026-01-23", "subtotal": 150.00, "iva": 18.00, "total": 168.00, "estado": "Completado" },
+    { "id": "PED010", "clienteId": "CLI010", "fecha": "2026-01-24", "subtotal": 1850.00, "iva": 222.00, "total": 2072.00, "estado": "Pendiente" }
+  ],
+  "detalle_pedido": [
+    { "id": "DET001", "pedidoId": "PED001", "productoId": "PROD001", "cantidad": 1, "detalle": "Laptop Dell XPS 15", "precioUnit": 1200.00 },
+    { "id": "DET002", "pedidoId": "PED002", "productoId": "PROD002", "cantidad": 1, "detalle": "Laptop HP Pavilion", "precioUnit": 850.00 },
+    { "id": "DET003", "pedidoId": "PED003", "productoId": "PROD003", "cantidad": 1, "detalle": "Monitor LG 27 pulgadas", "precioUnit": 320.00 },
+    { "id": "DET004", "pedidoId": "PED004", "productoId": "PROD004", "cantidad": 1, "detalle": "Teclado Mecánico Logitech", "precioUnit": 95.00 },
+    { "id": "DET005", "pedidoId": "PED004", "productoId": "PROD005", "cantidad": 1, "detalle": "Mouse Gamer Razer", "precioUnit": 65.00 },
+    { "id": "DET006", "pedidoId": "PED005", "productoId": "PROD006", "cantidad": 1, "detalle": "Smartphone Samsung Galaxy S23", "precioUnit": 950.00 },
+    { "id": "DET007", "pedidoId": "PED006", "productoId": "PROD007", "cantidad": 1, "detalle": "Tablet iPad Air", "precioUnit": 650.00 },
+    { "id": "DET008", "pedidoId": "PED007", "productoId": "PROD008", "cantidad": 1, "detalle": "Audífonos Sony WH-1000XM5", "precioUnit": 380.00 },
+    { "id": "DET009", "pedidoId": "PED008", "productoId": "PROD009", "cantidad": 1, "detalle": "Impresora HP LaserJet", "precioUnit": 280.00 },
+    { "id": "DET010", "pedidoId": "PED009", "productoId": "PROD010", "cantidad": 1, "detalle": "Webcam Logitech 4K", "precioUnit": 150.00 }
+  ]
+}
